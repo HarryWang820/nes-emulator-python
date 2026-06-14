@@ -1,0 +1,14 @@
+# ROM 文件（版权内容，不上传）
+*.nes
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 测试/调试脚本
+bench.py
+debug.py
+render_test.py
+test_pypy.py
+test_pypy2.py
